@@ -1,0 +1,182 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+
+
+header {
+  background-color: #ffffffe3;
+  padding: 20px;
+  margin: 40px;
+  border-radius: 20px;
+  display: flex;
+    justify-content: space-between;
+}
+#nono {
+  width: 100px;
+  height: 50px;
+}
+
+.lolo{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.lolo li a {
+    text-decoration:none;
+    color:blueviolet;
+}
+
+
+
+
+.card {
+    background-color:#ffffffe3;
+    border-radius: 20px;      
+    padding: 20px;            
+    margin: 40px;        
+    display: flex;             
+    align-items: center;      
+    gap: 20px;                
+}
+
+                
+.image img {
+    width: 100%;               
+    border-radius: 20px;      
+    display: block;
+}
+
+
+.haneen {
+    flex: 1;                   
+}
+
+
+#roro {
+    font-size: 34px;
+    color: #2d0c79;
+    margin-bottom: 20px;      
+
+}
+
+
+#2 { 
+    color: #381b66;
+    font-size: 17px;
+}
+
+
+.card {
+    background-color: #f1f3f4; 
+    border-radius: 40px;     
+    padding: 60px;            
+    margin: 40px 8%;        
+    display: flex;             
+    align-items: center;      
+    gap: 50px;                
+}
+
+.dodo {
+    flex: 1.5;                
+}
+
+.dodo h2 {
+    font-size: 32px;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+.dodo p {
+    color: #555555;
+    margin-bottom: 30px;
+}
+
+.statics {
+    display: flex;             
+    gap: 20px;                
+}
+
+
+.stat-card {
+    background-color: #e8f0fe;
+    padding: 25px 35px;
+    border-radius: 30px;     
+    text-align: center;
+}
+
+.stat-card strong {
+    font-size: 26px;
+    color: #000;
+    margin-bottom: 5px;
+}
+
+.stat-card p {
+    font-size: 14px;
+    color: #666;
+    margin: 0;                 /
+}
+
+.image-side {
+    flex: 1;                  
+    margin: 0;
+}
+
+.image-side img {
+    width: 100%;               
+    display: block;
+}
+
+
+.three{
+    padding: 40px 8%;
+    background-color: #ebeaea;
+}
+
+
+.card {
+    background-color: #fcfffb; 
+    display: flex;
+    align-items: center;
+    padding: 60px;
+    border-radius: 40px;
+    gap: 60px; 
+}
+
+
+.image {
+    flex: 1; 
+    margin: 0;
+}
+
+.image img {
+    width: 100%;
+    display: block;
+}
+
+
+.haneen {
+    flex: 1.5; 
+}
+
+.haneen h2 {
+    font-size: 30px;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+.haneen p {
+    font-size: 22px;
+    color: #333;
+    margin-top: 25px; 
+    margin-bottom: 10px;
+}
+
+.haneen p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #444;
+}
